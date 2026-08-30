@@ -34,7 +34,6 @@
     "build": "rollup -c",
     "prepublishOnly": "pnpm build",
     "pretest": "pnpm build",
-    "prepare": "pnpm build",
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
