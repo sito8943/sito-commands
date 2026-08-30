@@ -1,10 +1,16 @@
 {
   "name": "@sito/commands",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha.1",
   "description": "Headless command registry, scoped hotkeys and React bindings for Sito applications",
   "author": "Sito",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sito8943/sito-commands.git"
+  },
   "type": "module",
   "packageManager": "pnpm@10.34.4",
+  "sideEffects": false,
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,7 +33,9 @@
   "scripts": {
     "build": "rollup -c",
     "prepublishOnly": "pnpm build",
-    "pretest": "pnpm build"
+    "pretest": "pnpm build",
+    "prepare": "pnpm build",
+    "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
     "react": "^19.0.0"

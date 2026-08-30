@@ -19,6 +19,9 @@ export default {
       dir: "dist",
       format: "cjs",
       entryFileNames: "[name].cjs",
+      // Shared chunks must be .cjs too: the package is "type": "module", so a .js chunk would be
+      // parsed as ESM when require()d.
+      chunkFileNames: "[name]-[hash].cjs",
     },
   ],
   plugins: [
